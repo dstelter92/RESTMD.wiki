@@ -1,3 +1,7 @@
+#Replica Exchange Statistical-Temperature Molecular Dynamics
+
+####via modification of temper module in LAMMPS.
+
 ##Documentation
 
 ###Syntax (STMD)
