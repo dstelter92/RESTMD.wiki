@@ -30,3 +30,5 @@ Here, ${rep} is the replica index, does not change, and can be used to label dum
 Meanwhile, ${w} is the walker list, this is changed every accepted exchange. 
 ${w} must be updated after every restart, the last line of the 'log.lammps' file provides the walker list that should be used for ${w}. 
 It is a bad idea to use ${w} as file labels as it is not updated during the simulation. 
+
+Homogeneous temperature control must be used. All replicas must have the same kinetic temperature.
