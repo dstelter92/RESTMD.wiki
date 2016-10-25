@@ -49,8 +49,8 @@ RESTMD requires both the STMD fix and the restmd command to function.
 A single replica of STMD can be run using just the fix, and the normal 'run' command in LAMMPS. 
 To use the restmd command, two or more replicas must be used in 'partition-mode'. 
 
-######[For STMD](https://github.com/dstelter92/RESTMD/wiki/STMD) 
+####[STMD](https://github.com/dstelter92/RESTMD/wiki/STMD) 
 
 
-######For RESTMD:
+####For RESTMD:
 
