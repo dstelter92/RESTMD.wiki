@@ -52,5 +52,5 @@ To use the restmd command, two or more replicas must be used in 'partition-mode'
 ####[STMD](https://github.com/dstelter92/RESTMD/wiki/STMD) 
 
 
-####For RESTMD:
+####[RESTMD](https://github.com/dstelter92/RESTMD/wiki/RESTMD)
 
