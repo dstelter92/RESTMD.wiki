@@ -25,18 +25,18 @@ OREST controls if a restart file should be created, or read.
 A value of 0 means a new file will be created, this is usefull for starting new STMD simulations. 
 A value of 1 means an existing file will be read, it must have the proper format:
 
-> stage
-> f-value
-> Hcount
-> Swf
-> SWfold
-> SWchk
-> Count
-> totCi
-> CountPH
-> T1
-> T2
-> CTmin
+* > stage
+* > f-value
+* > Hcount
+* > Swf
+* > SWfold
+* > SWchk
+* > Count
+* > totCi
+* > CountPH
+* > T1
+* > T2
+* > CTmin
 > CTmax
 > T(U) array
 > H(U) array
