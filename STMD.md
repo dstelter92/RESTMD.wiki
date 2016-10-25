@@ -1,4 +1,10 @@
 ######For STMD: 
+
+Choice of binsize and f-value are important.
+Unlike WL, STMD samples according to T(U), an intensive quantity, so the  number of energy bins needed is NOT extensive. 
+The f-value is limited by the choice of binsize, a good starting value is f = 2.5 and a binsize to ensure you system has ~300-1000 bins. 
+The larger the binsize, the larger f can be.
+
 The fix requires specification of an initial f-value. 
 Once initially used in the simulation, if using the external restart files, it no longer needs to be changed in the LAMMPS input file. 
 It can be changed by modifing the 2nd line of the oREST.*.d file. 
@@ -21,16 +27,9 @@ In multicanonical simluations, the kinetic temperature, derived from the motion 
 Here, T0 is controlled by the any thermostat, but must be set to a constant value. 
 Typically, a higher value T0 is better as that leads towards faster motion and hence more efficient sampling.
 
-Choice of binsize and f-value are important.
-Unlike WL, STMD samples according to T(U), an intensive quantity, so the  number of energy bins needed is NOT extensive. 
-The f-value is limited by the choice of binsize, a good starting value is f = 2.5 and a binsize to ensure you system has ~300-1000 bins. 
-The larger the binsize, the larger f can be.
-
 Using more than 1000 bins, while sometimes necessary, is usually excessive and can be avoided. 
 Having too many bins drastically slows the convergence.
 Conversely, having too few bins can miss important features in T(U) and despite the 'better' sampling achieved, yield useless results.
-
-
 
 OREST controls if a restart file should be created, or read.
 A value of 0 means a new file will be created, this is usefull for starting new STMD simulations. 
