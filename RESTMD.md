@@ -21,6 +21,7 @@ Once Stage 1 is complete, the CountH value needs to be reset.
 To continue once past Stage 1, RE_flag = 1, OREST = 1, and EX_flag = 1.
 
 Using a walker list stored as a 'world' variable and a replica index is helpful for file management.
+For example, 4 replicas could be specified as:
 
 > variable rep world 0 1 2 3
 
@@ -28,6 +29,8 @@ Using a walker list stored as a 'world' variable and a replica index is helpful 
 
 Here, ${rep} is the replica index, does not change, and can be used to label dump files, restarts, etc...
 Meanwhile, ${w} is the walker list, this is changed every accepted exchange. 
+It should be noted that labelling files by ${rep} will create continuous trajectories, and have discontinuous parameters.
+
 ${w} must be updated after every restart, the last line of the 'log.lammps' file provides the walker list that should be used for ${w}. 
 It is a bad idea to use ${w} as file labels as it is not updated during the simulation. 
 
