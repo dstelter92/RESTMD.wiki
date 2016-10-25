@@ -45,12 +45,12 @@ A value of 1 means an existing file will be read, it must have the proper format
 *  totCi
 *  CountPH
 *  T1
-* > T2
-* > CTmin
-> CTmax
-> T(U) array
-> H(U) array
-> Production H(U) array
+*  T2
+*  CTmin
+* CTmax
+* T(U) array
+* H(U) array
+* Production H(U) array
 
 As many of these values are technical and detailed, it is usualy easiest to have LAMMPS create the restart file for you. 
 Usually only modification of the first three parameters, stage, f-value, and Hcount is needed.
